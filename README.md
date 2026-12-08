@@ -1,9 +1,9 @@
 # Landing zone uploader (proof of concept)
 
 A small web app that lets signed-in staff upload files into Data Lake storage in an
-Azure landing zone. Sign-in is Microsoft Entra ID (your staff tenant). App roles decide
-who can upload where. The app reaches storage with a managed identity over private
-endpoints. There are no keys, connection strings or secrets anywhere.
+Azure landing zone. Sign-in is Microsoft Entra ID (DAC Tenant). App roles decide
+who can upload where.. #TODO integrate with DAM. The app reaches storage with a managed identity over private
+endpoints. There are no keys, connection strings or secrets anywhere. No alarms / no suprises.
 
 ```
  Browser (on the corporate network / VPN)
