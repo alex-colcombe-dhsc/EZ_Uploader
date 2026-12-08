@@ -1,0 +1,6 @@
+# terraform init -backend-config=backend.hcl
+resource_group_name  = "rg-tfstate"
+storage_account_name = "sttfstateexample"
+container_name       = "tfstate"
+key                  = "lz-uploader/poc.tfstate"
+use_azuread_auth     = true

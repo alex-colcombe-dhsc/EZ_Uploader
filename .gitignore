@@ -1,0 +1,18 @@
+bin/
+obj/
+node_modules/
+client/dist/
+*.user
+.vs/
+.idea/
+.vscode/
+src/Uploader.Api/appsettings.Development.json
+src/Uploader.Api/wwwroot/
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate*
+infra/terraform/*.tfvars
+!infra/terraform/*.tfvars.example
+infra/terraform/backend.hcl
+*.tsbuildinfo

@@ -1,0 +1,10 @@
+**/bin
+**/obj
+**/node_modules
+client/dist
+infra
+tests
+.git
+.github
+**/appsettings.Development.json
+*.md
